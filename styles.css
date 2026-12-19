@@ -328,21 +328,10 @@ header {
     border-color: #66498F;
 }
 
-.CSCI355 {
+.project-preview-img {
     height: 100px;
     width: 150px;
-    border-radius: 15px;
-}
-
-.CSCI370 {
-    height: 100px;
-    width: 150px;
-    border-radius: 15px;
-}
-
-.mysql {
-    height: 100px;
-    width: 150px;
+    object-fit: cover;
     border-radius: 15px;
 }
 
